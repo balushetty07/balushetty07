@@ -34,65 +34,185 @@
 
 ## 👋 About Me
 
-I'm an **Electronics and Communication Engineering student at JSS Science and Technology University (formerly SJCE), Mysuru**. I'm interested in the overlap between **software, AI applications, and electronics**—especially projects where I can understand the full path from an idea to a working implementation.
 
-I use this profile as a practical engineering log: projects I've built, tools I've tried, and improvements I can explain. I'm still developing my skills, so I aim to represent my work clearly rather than present every technology as an area of expertise.
+## 👋 About Me
+
+I'm an **Electronics and Communication Engineering undergraduate at JSS Science and Technology University (formerly SJCE), Mysuru**, interested in the intersection of **software development, machine learning, artificial intelligence and electronics**.
+
+I enjoy building practical projects that combine programming with engineering concepts. My work includes machine-learning applications, AI-powered study tools and MATLAB-based image and video processing.
+
+I focus on understanding the complete development process — from problem definition and implementation to testing, evaluation and deployment.
+
+**Current Interests:** Applied Machine Learning | Python Development | AI Applications | Signal Processing
 
 <p align="center"><i>One idea at a time. One working version at a time. Keep learning, keep improving.</i></p>
 
 ## 🚀 Featured Projects
 
+
 <table>
   <tr>
+    <!-- PROJECT 1: SPAM GUARD -->
+    <td width="50%" valign="top">
+      <h3>🛡️ Spam Guard — Message Intelligence</h3>
+
+      <p><b>Three-model Machine Learning SMS classifier</b></p>
+
+      <p>
+        An interactive application that classifies messages as spam
+        or legitimate (ham), with a comparison of three machine
+        learning models: Naive Bayes, Logistic Regression and
+        MLP Neural Network.
+      </p>
+
+      <p><b>Classification Pipeline</b></p>
+
+      <p align="center">
+        <code>Message</code> →
+        <code>Preprocessing</code> →
+        <code>TF-IDF</code> →
+        <code>ML Models</code> →
+        <code>Prediction</code>
+      </p>
+
+      <p>
+        <a href="https://YOUR-VERCEL-URL.vercel.app">
+          <img src="https://img.shields.io/badge/Live_Demo-Open-16A34A?style=for-the-badge&logo=vercel&logoColor=white" alt="Spam Guard live demo" />
+        </a>
+        <a href="https://github.com/balushetty07/spam-classifier">
+          <img src="https://img.shields.io/badge/Source_Code-View-181717?style=for-the-badge&logo=github" alt="Spam Guard source code" />
+        </a>
+      </p>
+
+      <p>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+        <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
+        <img src="https://img.shields.io/badge/NLP-Text_Classification-2563EB?style=flat-square" alt="NLP" />
+        <img src="https://img.shields.io/badge/Naive_Bayes-Model-0F766E?style=flat-square" alt="Naive Bayes" />
+        <img src="https://img.shields.io/badge/Logistic_Regression-Model-0F766E?style=flat-square" alt="Logistic Regression" />
+        <img src="https://img.shields.io/badge/MLP-Neural_Network-6D28D9?style=flat-square" alt="MLP neural network" />
+        <img src="https://img.shields.io/badge/Deployment-Vercel-000000?style=flat-square&logo=vercel" alt="Vercel" />
+      </p>
+
+      <p>
+        <img src="https://img.shields.io/github/stars/balushetty07/spam-classifier?style=flat-square&label=stars&color=16A34A" alt="Spam Guard repository stars" />
+        <img src="https://img.shields.io/github/last-commit/balushetty07/spam-classifier?style=flat-square&label=last%20commit" alt="Last commit" />
+      </p>
+    </td>
+
+    <!-- PROJECT 2: NOTEMIND WEB -->
     <td width="50%" valign="top">
       <h3>🧠 NoteMind-Web</h3>
+
       <p><b>A browser-based AI study notebook</b></p>
-      <p>Upload notes, ask questions about the material, and inspect source snippets used to support answers. It also explores summaries, quizzes, flashcards, and document processing.</p>
-      <p><b>RAG flow</b></p>
-      <p align="center"><code>Documents</code> → <code>Extract</code> → <code>Chunk</code> → <code>Retrieve</code> → <code>Answer + Sources</code></p>
+
       <p>
-        <a href="https://note-mind-web.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-Open-16A34A?style=for-the-badge&logo=vercel&logoColor=white" alt="Open NoteMind-Web" /></a>
-        <a href="https://github.com/balushetty07/NoteMind-Web"><img src="https://img.shields.io/badge/Source_Code-View-181717?style=for-the-badge&logo=github" alt="NoteMind-Web source code" /></a>
+        Upload notes, ask questions about the material, and inspect
+        source snippets used to support answers. It also explores
+        summaries, quizzes, flashcards and document processing.
       </p>
-      <p><img src="https://img.shields.io/badge/Python-Flask-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python and Flask" /> <img src="https://img.shields.io/badge/RAG-Gemini-6D5BD0?style=flat-square" alt="RAG and Gemini" /> <img src="https://img.shields.io/badge/Frontend-HTML%20%7C%20CSS%20%7C%20JS-E34F26?style=flat-square" alt="HTML CSS and JavaScript" /></p>
-      <p><img src="https://img.shields.io/github/stars/balushetty07/NoteMind-Web?style=flat-square&label=stars&color=16A34A" alt="NoteMind-Web stars" /> <img src="https://img.shields.io/github/last-commit/balushetty07/NoteMind-Web?style=flat-square&label=last%20commit" alt="NoteMind-Web last commit" /></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🧩 NoteMind-AI</h3>
-      <p><b>A notes-based retrieval-augmented generation project</b></p>
-      <p>A Python and Gemini API implementation that answers questions using retrieved note sections and returns source information. The repository also documents OCR support and a small evaluation script.</p>
+
+      <p><b>RAG Pipeline</b></p>
+
+      <p align="center">
+        <code>Documents</code> →
+        <code>Extract</code> →
+        <code>Chunk</code> →
+        <code>Retrieve</code> →
+        <code>Answer + Sources</code>
+      </p>
+
       <p>
-        <a href="https://github.com/balushetty07/NoteMind-AI"><img src="https://img.shields.io/badge/Source_Code-Explore-181717?style=for-the-badge&logo=github" alt="NoteMind-AI source code" /></a>
+        <a href="https://note-mind-web.vercel.app">
+          <img src="https://img.shields.io/badge/Live_Demo-Open-16A34A?style=for-the-badge&logo=vercel&logoColor=white" alt="NoteMind live demo" />
+        </a>
+        <a href="https://github.com/balushetty07/NoteMind-Web">
+          <img src="https://img.shields.io/badge/Source_Code-View-181717?style=for-the-badge&logo=github" alt="NoteMind source code" />
+        </a>
       </p>
-      <p><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/Embeddings-Retrieval-0F766E?style=flat-square" alt="Embeddings and retrieval" /> <img src="https://img.shields.io/badge/Google_Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Google Gemini" /></p>
-      <p><img src="https://img.shields.io/github/stars/balushetty07/NoteMind-AI?style=flat-square&label=stars&color=16A34A" alt="NoteMind-AI stars" /> <img src="https://img.shields.io/github/last-commit/balushetty07/NoteMind-AI?style=flat-square&label=last%20commit" alt="NoteMind-AI last commit" /></p>
+
+      <p>
+        <img src="https://img.shields.io/badge/Python-Flask-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python Flask" />
+        <img src="https://img.shields.io/badge/RAG-Gemini-6D5BD0?style=flat-square" alt="RAG Gemini" />
+        <img src="https://img.shields.io/badge/HTML-CSS-JavaScript-E34F26?style=flat-square&logo=html5" alt="Frontend" />
+      </p>
+
+      <p>
+        <img src="https://img.shields.io/github/stars/balushetty07/NoteMind-Web?style=flat-square&label=stars&color=16A34A" alt="Stars" />
+        <img src="https://img.shields.io/github/last-commit/balushetty07/NoteMind-Web?style=flat-square&label=last%20commit" alt="Last commit" />
+      </p>
     </td>
   </tr>
+
   <tr>
-    <td width="50%" valign="top">
-      <h3>🛡️ Spam Classifier</h3>
-      <p><b>An NLP / machine-learning web demo</b></p>
-      <p>A web application for classifying messages as spam or non-spam. The project brings model-based text classification into an accessible interface.</p>
-      <p>
-        <a href="https://spam-classifier-balushetty07.streamlit.app"><img src="https://img.shields.io/badge/Live_Demo-Try_It-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Try the spam classifier" /></a>
-        <a href="https://github.com/balushetty07/spam-classifier"><img src="https://img.shields.io/badge/Source_Code-View-181717?style=for-the-badge&logo=github" alt="Spam classifier source code" /></a>
-      </p>
-      <p><img src="https://img.shields.io/badge/NLP-Text_Classification-2563EB?style=flat-square" alt="NLP text classification" /> <img src="https://img.shields.io/badge/Streamlit-Web_App-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit" /></p>
-      <p><img src="https://img.shields.io/github/stars/balushetty07/spam-classifier?style=flat-square&label=stars&color=16A34A" alt="Spam classifier stars" /> <img src="https://img.shields.io/github/last-commit/balushetty07/spam-classifier?style=flat-square&label=last%20commit" alt="Spam classifier last commit" /></p>
-    </td>
+    <!-- PROJECT 3: VIDEO ENCRYPTION -->
     <td width="50%" valign="top">
       <h3>🔐 VideoEncryptionProject</h3>
-      <p><b>A MATLAB-based video-processing project</b></p>
-      <p>Builds a preprocessing baseline for a future pixel-level video privacy and encryption pipeline, including frame extraction, RGB/YCbCr analysis, image reconstruction, luminance statistics, and frame-to-frame variation analysis.</p>
-      <p><b>Current status:</b> preprocessing baseline completed. Person segmentation, encryption/decryption, and security evaluation are future stages.</p>
+
+      <p><b>MATLAB-based video processing and privacy research</b></p>
+
       <p>
-        <a href="https://github.com/balushetty07/VideoEncryptionProject"><img src="https://img.shields.io/badge/Source_Code-View-181717?style=for-the-badge&logo=github" alt="Video Encryption Project source code" /></a>
+        Explores a pixel-level video privacy and encryption pipeline
+        through frame extraction, RGB/YCbCr analysis, image
+        reconstruction, luminance statistics and temporal variation.
       </p>
-      <p><img src="https://img.shields.io/badge/MATLAB-0076A8?style=flat-square&logo=mathworks&logoColor=white" alt="MATLAB" /> <img src="https://img.shields.io/badge/Image%20%26%20Video_Processing-0F766E?style=flat-square" alt="Image and video processing" /> <img src="https://img.shields.io/badge/Privacy-Research-6D28D9?style=flat-square" alt="Privacy research" /></p>
-      <p><img src="https://img.shields.io/github/last-commit/balushetty07/VideoEncryptionProject?style=flat-square&label=last%20commit" alt="Video Encryption Project last commit" /></p>
+
+      <p>
+        <b>Current Status:</b> Preprocessing and feature extraction
+        baseline completed. Segmentation, encryption/decryption
+        and security evaluation are future stages.
+      </p>
+
+      <p>
+        <a href="https://github.com/balushetty07/VideoEncryptionProject">
+          <img src="https://img.shields.io/badge/Source_Code-View-181717?style=for-the-badge&logo=github" alt="Video Encryption source code" />
+        </a>
+      </p>
+
+      <p>
+        <img src="https://img.shields.io/badge/MATLAB-0076A8?style=flat-square&logo=mathworks&logoColor=white" alt="MATLAB" />
+        <img src="https://img.shields.io/badge/Image_Processing-0F766E?style=flat-square" alt="Image processing" />
+        <img src="https://img.shields.io/badge/Video_Analysis-6D28D9?style=flat-square" alt="Video analysis" />
+      </p>
+
+      <p>
+        <img src="https://img.shields.io/github/last-commit/balushetty07/VideoEncryptionProject?style=flat-square&label=last%20commit" alt="Last commit" />
+      </p>
+    </td>
+
+    <!-- PROJECT 4: NOTEMIND AI -->
+    <td width="50%" valign="top">
+      <h3>🧩 NoteMind-AI</h3>
+
+      <p><b>A Python-based Retrieval-Augmented Generation project</b></p>
+
+      <p>
+        An implementation that uses Gemini API and retrieved note
+        sections to answer questions with source information.
+        The repository also documents OCR support and evaluation
+        experiments.
+      </p>
+
+      <p>
+        <a href="https://github.com/balushetty07/NoteMind-AI">
+          <img src="https://img.shields.io/badge/Source_Code-Explore-181717?style=for-the-badge&logo=github" alt="NoteMind AI source code" />
+        </a>
+      </p>
+
+      <p>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+        <img src="https://img.shields.io/badge/Embeddings-Retrieval-0F766E?style=flat-square" alt="Embeddings" />
+        <img src="https://img.shields.io/badge/Google_Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini" />
+      </p>
+
+      <p>
+        <img src="https://img.shields.io/github/stars/balushetty07/NoteMind-AI?style=flat-square&label=stars&color=16A34A" alt="Stars" />
+        <img src="https://img.shields.io/github/last-commit/balushetty07/NoteMind-AI?style=flat-square&label=last%20commit" alt="Last commit" />
+      </p>
     </td>
   </tr>
 </table>
+
 
 <p align="center">
   <a href="https://github.com/balushetty07?tab=repositories"><img src="https://img.shields.io/badge/Explore-All_Repositories-0F172A?style=for-the-badge&logo=github" alt="Explore all repositories" /></a>
@@ -167,11 +287,16 @@ I use this profile as a practical engineering log: projects I've built, tools I'
       <p>Try the RAG-powered study assistant.</p>
       <a href="https://note-mind-web.vercel.app"><img src="https://img.shields.io/badge/Open_Live_Demo-16A34A?style=for-the-badge&logo=vercel&logoColor=white" alt="Open NoteMind live demo" /></a>
     </td>
-    <td align="center" width="50%" valign="middle">
-      <h3>🛡️ Spam Classifier</h3>
-      <p>Try the message-classification web app.</p>
-      <a href="https://spam-classifier-balushetty07.streamlit.app"><img src="https://img.shields.io/badge/Launch_App-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Launch spam classifier" /></a>
-    </td>
+    
+<td align="center" width="50%" valign="middle">
+  <h3>🛡️ Spam Guard</h3>
+  <p>Try the three-model ML message classification application.</p>
+
+  <a href="https://YOUR-VERCEL-URL.vercel.app">
+    <img src="https://img.shields.io/badge/Launch_Spam_Guard-16A34A?style=for-the-badge&logo=vercel&logoColor=white" alt="Launch Spam Guard" />
+  </a>
+</td>
+
   </tr>
 </table>
 </div>
