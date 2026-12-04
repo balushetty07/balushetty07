@@ -1,235 +1,213 @@
+<!-- GitHub profile README for balushetty07 -->
 <a id="top"></a>
 
 <div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,55:312E81,100:0EA5E9&height=205&section=header&text=BALU%20S&fontSize=48&fontColor=F8FAFC&fontAlignY=36&desc=ELECTRONICS%20%26%20COMMUNICATION%20ENGINEERING&descAlignY=59&descSize=14&animation=fadeIn" alt="Balu S — Electronics and Communication Engineering" width="100%" />
 
-  <!-- Animated hero: retain the dark-to-green identity -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,55:14532D,100:22C55E&height=220&section=header&text=BALU%20S&fontSize=48&fontColor=F8FAFC&fontAlignY=35&desc=ELECTRONICS%20%E2%80%A2%20SOFTWARE%20%E2%80%A2%20APPLIED%20MACHINE%20LEARNING&descAlignY=57&descSize=15&animation=fadeIn" alt="Balu S — Electronics, software and applied machine learning" width="100%" />
-
-  <br />
-
-  <!-- Animated role / focus line -->
-  <img src="https://readme-typing-svg.demolab.com?font=Manrope&weight=600&size=19&pause=1200&color=16A34A&center=true&vCenter=true&width=820&height=45&lines=ECE+undergraduate+at+JSS+STU%2C+Mysuru;Building+practical+software+and+ML+projects;Exploring+NLP%2C+RAG+and+AI-powered+applications;Learning+signal+processing+with+MATLAB;Understand+%E2%86%92+Build+%E2%86%92+Evaluate+%E2%86%92+Improve" alt="Animated introduction" />
+  <h2>Hi, I'm Balu 👋</h2>
+  <img src="https://readme-typing-svg.demolab.com?font=Manrope&weight=600&size=18&pause=1300&color=38BDF8&center=true&vCenter=true&width=780&height=42&lines=ECE+undergraduate+at+JSS+STU%2C+Mysuru;Building+practical+Python+and+AI+projects;Exploring+machine+learning%2C+NLP+and+signal+processing" alt="Animated introduction" />
 
   <p>
-    <a href="https://github.com/balushetty07"><img src="https://img.shields.io/badge/GitHub-Projects%20%26%20Code-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
-    <a href="https://www.linkedin.com/in/balushetty07"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-    <a href="https://spam-guard-protection.vercel.app/"><img src="https://img.shields.io/badge/Spam%20Guard-Live%20Demo-15803D?style=flat-square&logo=vercel&logoColor=white" alt="Spam Guard live demo" /></a>
-    <a href="https://note-mind-web.vercel.app/"><img src="https://img.shields.io/badge/NoteMind-Live%20Demo-2563EB?style=flat-square&logo=vercel&logoColor=white" alt="NoteMind live demo" /></a>
+    <a href="https://github.com/balushetty07"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+    <a href="https://www.linkedin.com/in/balushetty07"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   </p>
-
   <p>
-    <img src="https://komarev.com/ghpvc/?username=balushetty07&style=flat-square&color=16A34A&label=PROFILE%20VIEWS" alt="Profile views" />
-    <img src="https://img.shields.io/github/followers/balushetty07?style=flat-square&label=FOLLOWERS&color=0F766E" alt="GitHub followers" />
+    <img src="https://komarev.com/ghpvc/?username=balushetty07&style=flat-square&color=0EA5E9&label=PROFILE+VIEWS" alt="Profile views" />
+    <img src="https://img.shields.io/github/followers/balushetty07?style=flat-square&label=FOLLOWERS&color=4F46E5" alt="GitHub followers" />
   </p>
-
 </div>
-
-<p align="center">
-  <a href="#about">About</a> &nbsp; · &nbsp;
-  <a href="#selected-work">Selected work</a> &nbsp; · &nbsp;
-  <a href="#toolkit">Toolkit</a> &nbsp; · &nbsp;
-  <a href="#coursework">Coursework</a> &nbsp; · &nbsp;
-  <a href="#activity">GitHub activity</a> &nbsp; · &nbsp;
-  <a href="#connect">Connect</a>
-</p>
 
 ---
 
-## About
+## About me
 
-I'm an **Electronics and Communication Engineering undergraduate at JSS Science and Technology University (formerly SJCE), Mysuru, India**. I'm interested in the space where **software, applied machine learning and electronics engineering** meet.
+I'm **Balu**, an **Electronics and Communication Engineering undergraduate at JSS Science and Technology University, Mysuru**. I enjoy building practical software projects and learning how different technologies work by using them.
 
-I learn by building: turning a concept into a working implementation, testing how it behaves, studying the results and documenting what still needs improvement. My projects range from NLP-based message classification and retrieval-augmented study tools to MATLAB experiments in digital signal processing and video analysis.
+My recent work includes Python-based machine-learning applications, AI study tools and MATLAB experiments in signal and video processing. I try to keep my projects understandable, test what I build and document the results clearly.
 
 <table>
   <tr>
     <td width="33%" valign="top">
-      <p><strong>EDUCATION</strong></p>
+      <p><strong>🎓 EDUCATION</strong></p>
       <p>Electronics & Communication Engineering<br />JSS Science and Technology University<br />Mysuru, India</p>
     </td>
     <td width="33%" valign="top">
-      <p><strong>AREAS I EXPLORE</strong></p>
-      <p>Applied ML · NLP · RAG<br />Python applications<br />DSP · Image & video processing</p>
+      <p><strong>🔎 INTERESTS</strong></p>
+      <p>Applied Machine Learning<br />AI Applications & NLP<br />Digital Signal Processing</p>
     </td>
     <td width="33%" valign="top">
-      <p><strong>HOW I WORK</strong></p>
-      <p>Understand the problem<br />Build and test<br />Evaluate and document</p>
+      <p><strong>🛠️ MY APPROACH</strong></p>
+      <p>Understand the problem<br />Build and test<br />Learn and improve</p>
     </td>
   </tr>
 </table>
 
-I value projects that I can explain clearly: the problem, the design choices, the implementation, the evaluation and the limitations. I'm continuing to strengthen my programming and engineering fundamentals through coursework and hands-on practice.
-
 ---
 
-## Selected work
+## Selected projects
 
-A selection of projects that show how I apply software and engineering concepts. Each repository contains the implementation details, setup instructions and current scope.
+<p><sub>A few projects I've worked on. Each repository has its own README with the implementation, setup instructions and further details.</sub></p>
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>01 · Spam Guard</h3>
-      <p><strong>Three-model SMS spam classification</strong></p>
+      <h3>🛡️ Spam Guard</h3>
+      <p><strong>SMS spam classification with machine learning</strong></p>
+      <p>A web application that classifies messages as spam or ham and compares Naive Bayes, Logistic Regression and an MLP neural network.</p>
       <p>
-        A deployed web application that classifies a text message as <code>SPAM</code> or
-        <code>HAM</code>. It combines shared text preprocessing and TF-IDF features with
-        three selectable supervised-learning models.
-      </p>
-      <p><strong>Implemented</strong></p>
-      <ul>
-        <li>Multinomial Naive Bayes, Logistic Regression and an MLP neural network.</li>
-        <li>FastAPI endpoint for predictions and model information.</li>
-        <li>Model comparison using accuracy, precision, recall, F1-score and confusion matrices.</li>
-        <li>Responsive HTML, CSS and JavaScript interface with model insights.</li>
-      </ul>
-      <p><strong>Held-out test snapshot</strong></p>
-      <p>
-        <strong>97.31% accuracy</strong> — Naive Bayes<br />
-        <strong>94.63% spam recall</strong> — Logistic Regression and MLP
-      </p>
-      <p><sub>Measured on 1,115 held-out messages in the evaluation report dated 2 December 2026. These results describe one test split, not guaranteed performance on future messages.</sub></p>
-      <p>
-        <a href="https://spam-guard-protection.vercel.app/"><strong>Live demo ↗</strong></a>
-        &nbsp;·&nbsp;
-        <a href="https://github.com/balushetty07/spam-guard"><strong>Source code ↗</strong></a>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+        <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+        <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
+        <img src="https://img.shields.io/badge/TF--IDF-0F766E?style=flat-square" alt="TF-IDF" />
+        <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
+        <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
+        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111827" alt="JavaScript" />
+        <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel" />
       </p>
       <p>
-        <sub>Python · FastAPI · scikit-learn · TF-IDF · HTML · CSS · JavaScript · Vercel</sub>
+        <a href="https://spam-guard-protection.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-Open-16A34A?style=for-the-badge&logo=vercel&logoColor=white" alt="Spam Guard live demo" /></a>
+        <a href="https://github.com/balushetty07/spam-guard"><img src="https://img.shields.io/badge/Source_Code-View-334155?style=for-the-badge&logo=github&logoColor=white" alt="Spam Guard source code" /></a>
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3>02 · NoteMind Web</h3>
-      <p><strong>AI study notebook powered by retrieval</strong></p>
+      <h3>🧠 NoteMind Web</h3>
+      <p><strong>AI-powered study notebook</strong></p>
+      <p>A browser-based study assistant that searches uploaded notes and answers questions with supporting source snippets.</p>
       <p>
-        A browser-based study assistant for adding notes and documents, asking questions
-        about their contents and inspecting the source snippets used to form an answer.
-        It combines a Flask API with the Google Gemini API.
-      </p>
-      <p><strong>Implemented</strong></p>
-      <ul>
-        <li>Document and image text extraction.</li>
-        <li>Chunking, embeddings and similarity-based retrieval.</li>
-        <li>Answers grounded in retrieved note sections, with source snippets.</li>
-        <li>Study aids including summaries, quizzes and flashcards.</li>
-      </ul>
-      <p align="center">
-        <code>Documents</code> → <code>Extract</code> → <code>Chunk</code> →
-        <code>Retrieve</code> → <code>Answer + Sources</code>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+        <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" alt="Flask" />
+        <img src="https://img.shields.io/badge/Gemini_API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Google Gemini API" />
+        <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
+        <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
+        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111827" alt="JavaScript" />
+        <img src="https://img.shields.io/badge/PDF.js-E34F26?style=flat-square" alt="PDF.js" />
+        <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel" />
       </p>
       <p>
-        <a href="https://note-mind-web.vercel.app/"><strong>Live demo ↗</strong></a>
-        &nbsp;·&nbsp;
-        <a href="https://github.com/balushetty07/NoteMind-Web"><strong>Source code ↗</strong></a>
+        <a href="https://note-mind-web.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-Open-16A34A?style=for-the-badge&logo=vercel&logoColor=white" alt="NoteMind Web live demo" /></a>
+        <a href="https://github.com/balushetty07/NoteMind-Web"><img src="https://img.shields.io/badge/Source_Code-View-334155?style=for-the-badge&logo=github&logoColor=white" alt="NoteMind Web source code" /></a>
       </p>
-      <p><sub>Python · Flask · Google Gemini API · Retrieval-Augmented Generation · HTML · CSS · JavaScript · Vercel</sub></p>
-      <p><sub>Project scope: a student-built learning prototype. AI-generated content can be incomplete or incorrect, so important answers should be checked against the original notes.</sub></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>03 · Pixel-Level Video Privacy</h3>
+      <h3>🔐 Pixel-Level Video Privacy</h3>
       <p><strong>MATLAB video preprocessing and analysis</strong></p>
+      <p>A preprocessing baseline for a video-privacy project, covering frame extraction, colour-space conversion and image-quality analysis. Encryption and security evaluation are future stages.</p>
       <p>
-        A MATLAB project exploring the preprocessing stages for a proposed pixel-level
-        video privacy and encryption pipeline. The completed baseline covers frame
-        extraction, RGB/YCbCr analysis, image reconstruction, luminance statistics and
-        frame-to-frame variation.
+        <img src="https://img.shields.io/badge/MATLAB-0076A8?style=flat-square&logo=mathworks&logoColor=white" alt="MATLAB" />
+        <img src="https://img.shields.io/badge/Image_Processing-2563EB?style=flat-square" alt="Image processing" />
+        <img src="https://img.shields.io/badge/Video_Analysis-7C3AED?style=flat-square" alt="Video analysis" />
       </p>
-      <p><strong>Measured preprocessing results</strong></p>
-      <ul>
-        <li>277 video frames analysed.</li>
-        <li>RGB → YCbCr → RGB round-trip PSNR: <strong>51.9636 dB</strong>.</li>
-        <li>Round-trip MSE: <strong>0.0000063627</strong>.</li>
-        <li>Average frame-to-frame mean absolute difference: <strong>15.3137</strong>.</li>
-      </ul>
-      <p><sub>Current status: preprocessing baseline completed. Person segmentation, encryption/decryption and security evaluation are planned stages; the complete encryption pipeline is not yet implemented.</sub></p>
-      <p><a href="https://github.com/balushetty07/VideoEncryptionProject"><strong>Source code ↗</strong></a></p>
-      <p><sub>MATLAB · Image processing · Video analysis · MSE · PSNR</sub></p>
+      <p>
+        <a href="https://github.com/balushetty07/VideoEncryptionProject"><img src="https://img.shields.io/badge/Source_Code-View-334155?style=for-the-badge&logo=github&logoColor=white" alt="Video privacy source code" /></a>
+      </p>
     </td>
     <td width="50%" valign="top">
-      <h3>04 · NoteMind AI</h3>
-      <p><strong>Python RAG study-assistant prototype</strong></p>
+      <h3>🧩 NoteMind AI</h3>
+      <p><strong>Python retrieval-augmented generation prototype</strong></p>
+      <p>A note-based question-answering prototype that retrieves relevant text sections, generates answers with source references and explores OCR for scanned documents.</p>
       <p>
-        An earlier, separate NoteMind implementation that answers questions from
-        personal notes using chunked text, embeddings and similarity-based retrieval.
-        Answers include the source file and supporting snippet.
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+        <img src="https://img.shields.io/badge/Gemini_API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Google Gemini API" />
+        <img src="https://img.shields.io/badge/RAG-6D5BD0?style=flat-square" alt="RAG" />
+        <img src="https://img.shields.io/badge/Embeddings-0F766E?style=flat-square" alt="Embeddings" />
+        <img src="https://img.shields.io/badge/OCR-475569?style=flat-square" alt="OCR" />
       </p>
-      <p><strong>Explored</strong></p>
-      <ul>
-        <li>Top-five chunk retrieval using cosine similarity.</li>
-        <li>Source-aware answers and an uncertainty response when notes do not contain the answer.</li>
-        <li>OCR support for scanned and handwritten PDFs.</li>
-        <li>A small, self-authored 12-question evaluation script.</li>
-      </ul>
-      <p><a href="https://github.com/balushetty07/NoteMind-AI"><strong>Source code ↗</strong></a></p>
-      <p><sub>Python · Google Gemini API · Embeddings · RAG · OCR</sub></p>
-      <p><sub>NoteMind AI is a separate prototype; NoteMind Web is the more developed browser-based application.</sub></p>
+      <p>
+        <a href="https://github.com/balushetty07/NoteMind-AI"><img src="https://img.shields.io/badge/Source_Code-View-334155?style=for-the-badge&logo=github&logoColor=white" alt="NoteMind AI source code" /></a>
+      </p>
+    </td>
+  </tr>
+</table>
+
+### Coursework & practice
+
+| Repository | What I'm practising | Technologies |
+|---|---|---|
+| [MATLAB DSP Lab](https://github.com/balushetty07/matlab-dsp-lab) | Sampling, DTFT/DFT and basic DSP properties through lab programs. | <img src="https://img.shields.io/badge/MATLAB-0076A8?style=flat-square&logo=mathworks&logoColor=white" alt="MATLAB" /> |
+| [Git & GitHub Practice](https://github.com/balushetty07/git-github-practice) | Repository setup, commits, branches, remotes and command-line workflows. | <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" /> <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /> <img src="https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white" alt="PowerShell" /> |
+| [Earlier Spam Classifier](https://github.com/balushetty07/spam-classifier) | An earlier Streamlit implementation of the SMS spam-classification project. The newer three-model application is featured above as Spam Guard. | <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn" /> <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit" /> |
+
+---
+
+## Toolbox
+
+<p><sub>Technologies I've used in projects or coursework, or am currently learning. The badges show areas of practical exposure, not expert-level proficiency.</sub></p>
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>⌘ Languages</h3>
+      <p>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+        <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C" />
+        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111827" alt="JavaScript" />
+        <img src="https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge&logo=mathworks&logoColor=white" alt="MATLAB" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>◈ Machine Learning & NLP</h3>
+      <p>
+        <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
+        <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
+        <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
+        <img src="https://img.shields.io/badge/TF--IDF-0F766E?style=for-the-badge" alt="TF-IDF" />
+        <img src="https://img.shields.io/badge/Naive_Bayes-2563EB?style=for-the-badge" alt="Naive Bayes" />
+        <img src="https://img.shields.io/badge/Logistic_Regression-4F46E5?style=for-the-badge" alt="Logistic Regression" />
+        <img src="https://img.shields.io/badge/MLP-7C3AED?style=for-the-badge" alt="MLP" />
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>✧ AI & Retrieval</h3>
+      <p>
+        <img src="https://img.shields.io/badge/Google_Gemini_API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google Gemini API" />
+        <img src="https://img.shields.io/badge/RAG-6D5BD0?style=for-the-badge" alt="RAG" />
+        <img src="https://img.shields.io/badge/Embeddings-0F766E?style=for-the-badge" alt="Embeddings" />
+        <img src="https://img.shields.io/badge/OCR-475569?style=for-the-badge" alt="OCR" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>⌘ Web & Deployment</h3>
+      <p>
+        <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
+        <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask" />
+        <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+        <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+        <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>⌁ ECE & Processing</h3>
+      <p>
+        <img src="https://img.shields.io/badge/Digital_Signal_Processing-0F766E?style=for-the-badge" alt="Digital signal processing" />
+        <img src="https://img.shields.io/badge/Image_Processing-2563EB?style=for-the-badge" alt="Image processing" />
+        <img src="https://img.shields.io/badge/Video_Analysis-7C3AED?style=for-the-badge" alt="Video analysis" />
+        <img src="https://img.shields.io/badge/MSE_%26_PSNR-475569?style=for-the-badge" alt="MSE and PSNR" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>⚙ Tools</h3>
+      <p>
+        <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+        <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+        <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="Visual Studio Code" />
+      </p>
     </td>
   </tr>
 </table>
 
 ---
-
-<a id="coursework"></a>
-
-## Coursework & engineering practice
-
-Alongside application projects, I use smaller repositories to practise core ECE and software-development concepts.
-
-| Repository | Focus | Topics / practice |
-|---|---|---|
-| [MATLAB DSP Lab](https://github.com/balushetty07/matlab-dsp-lab) | Digital Signal Processing | Basic signal operations, Nyquist sampling, DTFT, DFT, IDTFT, IDFT and DFT properties including linearity, periodicity, circular shift and symmetry. |
-| [Git & GitHub Practice Lab](https://github.com/balushetty07/git-github-practice) | Version control fundamentals | Repository setup, status, staging, commits, remotes, push/pull, diffs and branch/merge practice. |
-
-<details>
-  <summary><strong>Earlier spam-classification iteration</strong></summary>
-  <br />
-  [Spam Classifier — earlier Streamlit version](https://github.com/balushetty07/spam-classifier) is a separate two-model implementation using TF-IDF, Naive Bayes, Logistic Regression and a Streamlit dashboard. The current three-model FastAPI/Vercel application is maintained in [Spam Guard](https://github.com/balushetty07/spam-guard).
-</details>
-
----
-
-<a id="toolkit"></a>
-
-## Technical toolkit
-
-These are technologies used in my repositories, coursework or current learning. The list represents practical exposure—not a claim of expert-level proficiency in every item.
-
-| Area | Tools and concepts |
-|---|---|
-| **Programming** | Python · C fundamentals · JavaScript · MATLAB |
-| **Machine learning** | scikit-learn · TF-IDF · Naive Bayes · Logistic Regression · MLP · classification metrics |
-| **AI applications** | Google Gemini API · embeddings · retrieval-augmented generation · OCR workflows |
-| **Web development** | FastAPI · Flask · HTML · CSS · JavaScript · Vercel |
-| **Data & engineering** | NumPy · pandas · digital signal processing · image/video processing · MSE · PSNR |
-| **Developer tools** | Git · GitHub · VS Code |
-
----
-
-## Engineering approach
-
-I try to make each project explainable and testable, not just presentable.
-
-<p align="center">
-  <strong>UNDERSTAND</strong> &nbsp; → &nbsp;
-  <strong>DESIGN</strong> &nbsp; → &nbsp;
-  <strong>IMPLEMENT</strong> &nbsp; → &nbsp;
-  <strong>EVALUATE</strong> &nbsp; → &nbsp;
-  <strong>DOCUMENT</strong>
-</p>
-
-That means recording the method, reporting meaningful metrics, identifying limitations and being clear about what is complete versus what remains future work.
-
----
-
-<a id="activity"></a>
 
 ## GitHub activity
 
 <div align="center">
-  <img height="170" src="https://github-stats-extended.vercel.app/api?username=balushetty07&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" alt="GitHub contribution statistics" />
-  <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=balushetty07&layout=compact&hide_border=true&theme=transparent&langs_count=8" alt="Most-used repository languages" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=balushetty07&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" alt="GitHub statistics" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=balushetty07&layout=compact&hide_border=true&theme=transparent&langs_count=8" alt="Top languages" />
 </div>
 
 <div align="center">
@@ -246,23 +224,14 @@ That means recording the method, reporting meaningful metrics, identifying limit
   </picture>
 </div>
 
-<p align="center"><sub>Statistics and streak images are provided by external services and may occasionally be delayed or unavailable. The contribution snake depends on the GitHub Actions workflow generating the SVG files in the <code>output</code> branch.</sub></p>
+<p align="center"><sub>The streak and statistics are provided by external services and may occasionally be delayed. The contribution snake depends on the GitHub Actions workflow that generates the SVG files in the <code>output</code> branch.</sub></p>
 
 ---
 
-## Connect
-
-I'm interested in learning from engineers, collaborating on practical projects and exploring opportunities that connect software with electronics.
-
-<p align="center">
-  <a href="https://github.com/balushetty07"><img src="https://img.shields.io/badge/GitHub-Explore%20my%20work-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" /></a>
-  <a href="https://www.linkedin.com/in/balushetty07"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn profile" /></a>
-</p>
-
 <div align="center">
-  <p><strong>Thanks for visiting.</strong></p>
-  <p><sub>Building at the intersection of software and electronics — one thoughtful iteration at a time.</sub></p>
+  <h3>Thanks for visiting!</h3>
+  <p>I’m learning, building and improving one project at a time.</p>
   <a href="#top">Back to top ↑</a>
   <br /><br />
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:22C55E,100:0F172A&height=105&section=footer" alt="Green gradient footer" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0EA5E9,100:0B1020&height=105&section=footer" alt="Blue gradient footer" width="100%" />
 </div>
