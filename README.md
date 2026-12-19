@@ -1,6 +1,6 @@
 # Balu S
 
-<p align="left">
+<p align="center">
   <a href="https://github.com/balushetty07"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub" /></a>
   <a href="https://www.linkedin.com/in/balushetty07"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
 </p>
@@ -11,7 +11,7 @@ I'm a third-year **Electronics and Communication Engineering student at JSS Scie
 
 I learn by implementing concepts, testing what I build, and improving it through hands-on practice.
 
-## Selected Projects
+## Projects
 
 ### 🛡️ Spam Guard
 **SMS Spam Classification Using Machine Learning**
@@ -56,13 +56,6 @@ An ongoing video-privacy project involving video-frame processing, person segmen
 - HTML, CSS
 - Git, GitHub, VS Code
 - MATLAB
-
-**ECE Core Subjects**
-- Digital Signal Processing
-- Microcontrollers
-- Digital Electronics
-- Signals and Systems
-- Image and Video Processing
 
 **Coursework & Practice**
 - [MATLAB DSP Lab](https://github.com/balushetty07/matlab-dsp-lab) — Sampling, DTFT/DFT, and basic DSP properties through lab programs.
